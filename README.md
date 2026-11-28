@@ -69,10 +69,10 @@ The Logistic Regression model was evaluated on the test dataset using the follow
 
 # Understanding the Results
 
-- Accuracy (98.25%):** The model correctly classified approximately 98.25% of the test samples.
-- Precision (97.62%):** Approximately 97.62% of the samples predicted as positive were actually positive.
-- Recall (97.62%):** The model identified approximately 97.62% of the actual positive samples.
-- F1 Score (97.62%):** The harmonic mean of precision and recall, indicating a balance between the two metrics.
+- Accuracy (98.25%): The model correctly classified approximately 98.25% of the test samples.
+- Precision (97.62%): Approximately 97.62% of the samples predicted as positive were actually positive.
+- Recall (97.62%): The model identified approximately 97.62% of the actual positive samples.
+- F1 Score (97.62%): The harmonic mean of precision and recall, indicating a balance between the two metrics.
 
 These results indicate strong classification performance on the test dataset.
 
