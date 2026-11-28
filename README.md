@@ -38,23 +38,44 @@ The dataset includes features such as:
 
 These measurements are used as input features for the classification model.
 
-## Machine Learning Workflow
+# Machine Learning Workflow
 
-1. Data Loading:** Importing the dataset and required Python libraries.
-2. Data Exploration:** Understanding the dataset, feature distributions, and target classes.
-3. Data Preprocessing:** Preparing the features and target variable for model training.
-4. Train-Test Split:** Dividing the dataset into training and testing subsets.
-5. Model Training:** Training a Logistic Regression classifier.
-6. Prediction:** Using the trained model to predict tumor classifications.
-7. Model Evaluation:** Evaluating predictions using classification metrics.
+1. Data Loading: Importing the dataset and required Python libraries.
+2. Data Exploration: Understanding the dataset, feature distributions, and target classes.
+3. Data Preprocessing: Preparing the features and target variable for model training.
+4. Train-Test Split: Dividing the dataset into training and testing subsets.
+5. Model Training: Training a Logistic Regression classifier.
+6. Prediction: Using the trained model to predict tumor classifications.
+7. Model Evaluation: Evaluating predictions using classification metrics.
 
 # Model
 
-*Logistic Regression**
+Logistic Regression
 
 Logistic Regression is a supervised machine learning algorithm used for binary classification. It estimates the probability of a sample belonging to a particular class.
 
 The model is trained to distinguish between malignant and benign tumors using the diagnostic features provided in the dataset.
+
+# Model Performance
+
+The Logistic Regression model was evaluated on the test dataset using the following classification metrics:
+
+| Evaluation Metric | Score |
+|---|---:|
+| Accuracy | 98.25% |
+| Precision | 97.62% |
+| Recall | 97.62% |
+| F1 Score | 97.62% |
+
+# Understanding the Results
+
+- Accuracy (98.25%):** The model correctly classified approximately 98.25% of the test samples.
+- Precision (97.62%):** Approximately 97.62% of the samples predicted as positive were actually positive.
+- Recall (97.62%):** The model identified approximately 97.62% of the actual positive samples.
+- F1 Score (97.62%):** The harmonic mean of precision and recall, indicating a balance between the two metrics.
+
+These results indicate strong classification performance on the test dataset.
+
 
 # Project Structure
 
